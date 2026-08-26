@@ -1,0 +1,16 @@
+# Ignore local compiled binaries and executables
+main
+*.exe
+*.out
+*.o
+
+# Ignore local g++ shortcuts/scripts if you don't want them tracked
+g++
+
+# Ignore OS specific metadata files
+.DS_Store
+Thumbs.db
+
+# Ignore VS Code configuration files (optional)
+.vscode/
+
